@@ -1,11 +1,21 @@
 Welcome to the ProcalParsing wiki!
 
+### Inspired by...
+
 Procal is a language for programmable calculators based on that on the Casio fx50-f scientific calculator (below refers to this language as "the foundation language"). The main differences between Procal and other common programming language are:
 
 - A list of predefined functions and scientific constants are given
 - The user design "programs" (calculation procedures) to be run by the parser, but cannot create "functions".
 - There is only 1 type of data, which is "Number".
 - Variables are accessed without needing to be declared, and they persist unless the parser is closed without saving.
+
+### Design Aims
+
+- Fully emulate the `COMP` mode on a Casio fx50-f
+- Backward-compatible with Casio fx50-f programs in `COMP` mode.
+- Add new functions 
+
+### Features
 
 There are a few differences between Procal and the foundation language and they are considered as "features":
 

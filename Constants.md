@@ -33,9 +33,9 @@ Constants are supplied by the parser. They are identified with a `&` prefix, e.g
 |R_inf|Rydberg constant|`10973931.568525 1/m`|
 |u|Atomic mass constant|`1.66053886E-27 kg`|
 |mu_p|Proton magnetic moment|`1.41060671E-26 J/T`|
-|mu_e|Electron magnetic moment|-9.28476412E-24 J/T`|
-|mu_n|Neutron magnetic moment|-9.6623645E-27 J/T`|
-|mu_mu|Muon magnetic moment|-4.49044799E-26 J/T`|
+|mu_e|Electron magnetic moment|`-9.28476412E-24 J/T`|
+|mu_n|Neutron magnetic moment|`-9.6623645E-27 J/T`|
+|mu_mu|Muon magnetic moment|`-4.49044799E-26 J/T`|
 |F|Faraday constant|`96485.3383 C/mol`|
 |e|Elementary charge|`1.60217653E-19 C`|
 |N_A|Avogadro constant|`1.60217653E-19 1/mol`|
